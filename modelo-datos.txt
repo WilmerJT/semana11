@@ -1,0 +1,71 @@
+Entidad: Causa
+
+Campos principales:
+- id
+- titulo
+- descripcion
+- categoria
+- municipio
+- fecha_creacion
+- estado
+
+Propósito:
+Guardar las causas o problemáticas reportadas por la comunidad para que puedan ser consultadas, recibir apoyos y hacer seguimiento a su estado.
+
+
+Entidad: Apoyo
+
+Campos principales:
+- id
+- causa_id
+- fecha_apoyo
+
+Propósito:
+Registrar los apoyos que recibe cada causa para medir la participación ciudadana y evidenciar el respaldo de la comunidad.
+
+
+Entidad: Reporte
+
+Campos principales:
+- id
+- causa_id
+- descripcion
+- evidencia
+- fecha_reporte
+Entidad: Causa
+
+Campos principales:
+- id
+- titulo
+- descripcion
+- categoria
+- municipio
+- fecha_creacion
+- estado
+
+Propósito:
+Guardar las causas o problemáticas reportadas por la comunidad para que puedan ser consultadas, recibir apoyos y hacer seguimiento a su estado.
+
+
+Entidad: Apoyo
+
+Campos principales:
+- id
+- causa_id
+- fecha_apoyo
+
+Propósito:
+Registrar los apoyos que recibe cada causa para medir la participación ciudadana y evidenciar el respaldo de la comunidad.
+
+
+Entidad: Reporte
+
+Campos principales:
+- id
+- causa_id
+- descripcion
+- evidencia
+- fecha_reporte
+
+Propósito:
+Almacenar las evidencias o reportes relacionados con una causa, facilitando el seguimiento y la verificación de la información.
